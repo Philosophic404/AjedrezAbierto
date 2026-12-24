@@ -1,0 +1,13 @@
+/build/
+__pycache__/
+*.sqlite3*
+.venv/
+.env
+*.pem
+*.key
+*.pgn
+*.pt
+*.onnx
+*.log
+*.pyc
+.DS_Store

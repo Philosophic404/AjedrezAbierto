@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.wasm binary
+*.ttf binary
+*.zip binary
+*.gz binary
+ui/vendor/stockfish.js -text
+ui/vendor/chess.js -text

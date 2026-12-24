@@ -1,0 +1,2 @@
+970f5e048a1a7e91f1a57d4d6740cb22118bd5ace1a3344eab4994126c6f1b59  AjedrezAbierto-0.1.0-linux-x86_64.tar.gz
+abf94f64f23fc320151a3bed9e741077b2cafbb5f4d933889caa4a296cdf6884  AjedrezAbierto-0.1.0-windows-x64.zip

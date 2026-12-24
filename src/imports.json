@@ -1,0 +1,7 @@
+{
+"KERNEL32":"ExitProcess GetStdHandle WriteFile ReadFile GetEnvironmentVariableW",
+"SHELL32":"ShellExecuteA",
+"WS2_32":"WSAStartup socket setsockopt bind getsockname listen accept closesocket recv send",
+"BCRYPT":"BCryptGenRandom",
+"winsqlite3":"sqlite3_open16 sqlite3_exec sqlite3_prepare_v2 sqlite3_step sqlite3_column_text sqlite3_column_bytes sqlite3_bind_text sqlite3_finalize sqlite3_close sqlite3_changes"
+}
